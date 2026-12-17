@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arsh Saini's hobbies and interests: movies, series, anime, football, cricket, chess and documentaries.">
+  <title>My Hobbies | Arsh Saini</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">AS<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Resume</a>
+      <a href="html-cheatsheet.html">HTML Cheat Sheet</a>
+      <a href="css-cheatsheet.html">CSS Cheat Sheet</a>
+      <a href="javascript-cheatsheet.html">JavaScript Cheat Sheet</a>
+      <a class="active" href="hobby.html">My Hobbies</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme">◐</button>
+  </header>
+
+  <main class="section-wrap page-main">
+    <section class="page-intro hobby-intro">
+      <p class="eyebrow">ABOUT MY FREE TIME</p>
+      <h1>My Hobbies</h1>
+      <p class="hero-text">In my free time, I like watching movies, TV series, anime and documentaries. I also enjoy playing football, cricket and chess. These are some of the things I like to do when I am not studying.</p>
+    </section>
+
+    <section class="hobby-feature" aria-label="Hobby introduction">
+      <div class="hobby-feature-copy">
+        <span class="tag">MY FREE TIME</span>
+        <h2>What I like to do</h2>
+        <p>I enjoy watching different kinds of shows and learning new things from documentaries. I also like sports and games because they are fun and keep me busy.</p>
+      </div>
+      <div class="hobby-feature-art" aria-hidden="true"><span>🎬</span><span>⚽</span><span>♟️</span><span>🏏</span></div>
+    </section>
+
+    <div class="hobby-filter-area">
+      <div><p class="eyebrow">MY FREE TIME</p><h2 class="hobby-section-title">My hobbies</h2></div>
+      <div class="hobby-filters" role="group" aria-label="Filter hobbies">
+        <button class="hobby-filter active" type="button" data-filter="all">All</button>
+        <button class="hobby-filter" type="button" data-filter="watch">Watching</button>
+        <button class="hobby-filter" type="button" data-filter="play">Playing</button>
+      </div>
+    </div>
+
+    <section class="hobby-grid" id="hobbyGrid">
+      <article class="hobby-card" data-kind="watch"><div class="hobby-icon movie-icon">🎬</div><span class="tag">WATCHING</span><h3>Movies</h3><p>I like watching movies because there are many different stories and genres to enjoy.</p></article>
+      <article class="hobby-card" data-kind="watch"><div class="hobby-icon series-icon">📺</div><span class="tag">WATCHING</span><h3>Series</h3><p>I enjoy watching series because I can follow the story over many episodes.</p></article>
+      <article class="hobby-card" data-kind="watch"><div class="hobby-icon anime-icon">🌸</div><span class="tag">WATCHING</span><h3>Anime</h3><p>I like anime because of its animation, characters and interesting stories.</p></article>
+      <article class="hobby-card" data-kind="watch"><div class="hobby-icon doc-icon">🌍</div><span class="tag">WATCHING</span><h3>Documentaries</h3><p>I watch documentaries to learn about real events, people, places and different topics.</p></article>
+      <article class="hobby-card" data-kind="play"><div class="hobby-icon football-icon">⚽</div><span class="tag">PLAYING</span><h3>Football</h3><p>I enjoy playing football with other people. It is fun and helps me stay active.</p></article>
+      <article class="hobby-card" data-kind="play"><div class="hobby-icon cricket-icon">🏏</div><span class="tag">PLAYING</span><h3>Cricket</h3><p>I also like playing cricket. I enjoy batting, bowling and playing as part of a team.</p></article>
+      <article class="hobby-card" data-kind="play"><div class="hobby-icon chess-icon">♟️</div><span class="tag">PLAYING</span><h3>Chess</h3><p>I like playing chess because I have to think before making each move.</p></article>
+    </section>
+
+    <section class="content-section hobby-details">
+      <div class="section-heading"><p class="eyebrow">MY INTERESTS</p><h2>Watching and playing</h2><p class="muted">Here is a simple list of the things I like watching and playing.</p></div>
+      <div class="resume-grid">
+        <article class="panel">
+          <h3>Things I like watching</h3>
+          <div class="table-wrap"><table><caption>Entertainment interests</caption><thead><tr><th>Type</th><th>What I enjoy</th></tr></thead><tbody>
+            <tr><td>Movies</td><td>Stories, characters and filmmaking</td></tr>
+            <tr><td>Series</td><td>Following stories over multiple episodes</td></tr>
+            <tr><td>Anime</td><td>Animation and imaginative storytelling</td></tr>
+            <tr><td>Documentaries</td><td>Learning about real-world topics</td></tr>
+          </tbody></table></div>
+        </article>
+        <article class="panel">
+          <h3>Things I like playing</h3>
+          <div class="table-wrap"><table><caption>Sports and games</caption><thead><tr><th>Activity</th><th>What it helps me practise</th></tr></thead><tbody>
+            <tr><td>Football</td><td>Teamwork and communication</td></tr>
+            <tr><td>Cricket</td><td>Coordination and concentration</td></tr>
+            <tr><td>Chess</td><td>Strategy and problem-solving</td></tr>
+          </tbody></table></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="hobby-note"><span class="hobby-note-icon">💡</span><div><h2>Why I like my hobbies</h2><p>I like having different hobbies. Watching movies and shows helps me relax, and documentaries teach me new things. Playing football and cricket is fun, and chess makes me think. I enjoy doing these activities in my free time.</p></div></section>
+  </main>
+  <footer class="site-footer"><span>© <span id="year"></span> Arsh Saini</span><span>My hobbies and interests</span></footer>
+</body>
+</html>

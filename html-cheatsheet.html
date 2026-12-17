@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A practical HTML cheat sheet with common elements and examples.">
+  <title>HTML Cheat Sheet | Arsh Saini</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">AS<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation"><a href="index.html">Resume</a><a class="active" href="html-cheatsheet.html">HTML Cheat Sheet</a><a href="css-cheatsheet.html">CSS Cheat Sheet</a><a href="javascript-cheatsheet.html">JavaScript Cheat Sheet</a><a href="hobby.html">My Hobbies</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme">◐</button>
+  </header>
+  <main class="section-wrap page-main">
+    <div class="page-intro"><p class="eyebrow">MY DEVELOPER NOTES · 01</p><h1>HTML <span>cheat sheet</span></h1><p class="hero-text">A quick reference to HTML elements I use when building the structure of a web page. Use the search box to find a tag or topic.</p></div>
+    <div class="toolbar"><label class="search-label" for="htmlSearch">Search HTML notes</label><input id="htmlSearch" class="search-input" type="search" placeholder="Try: links, images, forms..."><span id="htmlCount" class="muted" aria-live="polite">15 topics</span></div>
+    <div class="cheat-grid" id="htmlCards">
+      <article class="cheat-card"><span class="tag">Document</span><h2>&lt;!DOCTYPE html&gt;</h2><p>Declares that the document uses modern HTML.</p><pre><code>&lt;!DOCTYPE html&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Document</span><h2>&lt;html&gt;</h2><p>The root element that contains the whole page.</p><pre><code>&lt;html lang="en"&gt;...&lt;/html&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Metadata</span><h2>&lt;head&gt;</h2><p>Holds page information and links to resources.</p><pre><code>&lt;head&gt;...&lt;/head&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Metadata</span><h2>&lt;meta&gt;</h2><p>Provides information such as character set and viewport.</p><pre><code>&lt;meta charset="UTF-8"&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Text</span><h2>&lt;h1&gt; to &lt;h6&gt;</h2><p>Creates headings from the most important to the least important.</p><pre><code>&lt;h1&gt;Main heading&lt;/h1&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Text</span><h2>&lt;p&gt;</h2><p>Defines a paragraph of text.</p><pre><code>&lt;p&gt;A short paragraph.&lt;/p&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Text</span><h2>&lt;strong&gt;</h2><p>Marks text as important; browsers usually show it in bold.</p><pre><code>&lt;strong&gt;Important&lt;/strong&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Links</span><h2>&lt;a&gt;</h2><p>Creates a link. The href attribute sets its destination.</p><pre><code>&lt;a href="about.html"&gt;About&lt;/a&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Media</span><h2>&lt;img&gt;</h2><p>Displays an image. Use alt text to describe it.</p><pre><code>&lt;img src="photo.jpg" alt="Description"&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Lists</span><h2>&lt;ul&gt; and &lt;li&gt;</h2><p>Creates a bulleted list and its list items.</p><pre><code>&lt;ul&gt;&lt;li&gt;First&lt;/li&gt;&lt;/ul&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Lists</span><h2>&lt;ol&gt;</h2><p>Creates a numbered list.</p><pre><code>&lt;ol&gt;&lt;li&gt;Step one&lt;/li&gt;&lt;/ol&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Layout</span><h2>&lt;div&gt;</h2><p>A generic block container used to group content.</p><pre><code>&lt;div class="card"&gt;...&lt;/div&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Semantic</span><h2>&lt;header&gt;</h2><p>Represents introductory content for a page or section.</p><pre><code>&lt;header&gt;...&lt;/header&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Semantic</span><h2>&lt;nav&gt; and &lt;main&gt;</h2><p>Identify the main navigation and the page's primary content.</p><pre><code>&lt;nav&gt;...&lt;/nav&gt;
+&lt;main&gt;...&lt;/main&gt;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Forms</span><h2>&lt;form&gt; and &lt;input&gt;</h2><p>Collects user input. A label helps explain each field.</p><pre><code>&lt;label for="email"&gt;Email&lt;/label&gt;
+&lt;input id="email" type="email"&gt;</code></pre><button class="copy-button">Copy</button></article>
+    </div>
+    <div class="resource-box"><h2>Learning resource</h2><p>For more examples, visit <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">W3Schools HTML Tutorial</a>.</p></div>
+  </main>
+  <footer class="site-footer"><span>© <span id="year"></span> Arsh Saini</span><span>HTML learning notes</span></footer>
+</body>
+</html>

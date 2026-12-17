@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arsh Saini's personal portfolio and software development learning portfolio.">
+  <title>Arsh Saini | Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">AS<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="index.html">Resume</a>
+      <a href="html-cheatsheet.html">HTML Cheat Sheet</a>
+      <a href="css-cheatsheet.html">CSS Cheat Sheet</a>
+      <a href="javascript-cheatsheet.html">JavaScript Cheat Sheet</a>
+    <a href="hobby.html">My Hobbies</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme">◐</button>
+  </header>
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">PERSONAL PORTFOLIO · SOFTWARE DEVELOPMENT</p>
+        <h1>Hello, I'm <span>Arsh Saini.</span></h1>
+        <p class="hero-text">Software Development Diploma student at Bow Valley College. I am building my knowledge of programming and software development and learning through my studies and hands-on practice.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#resume">View my resume</a>
+          <a class="button secondary" href="hobby.html">My hobbies</a>
+        </div>
+      </div>
+      <div class="hero-card profile-card">
+        <img class="profile-photo" src="images/arsh-saini.png" alt="Portrait of Arsh Saini">
+        <p class="card-label">SOFTWARE DEVELOPMENT</p>
+        <h2>Diploma Student</h2>
+        <p>Bow Valley College</p>
+        <div class="status"><span></span> Learning and building new skills</div>
+      </div>
+    </section>
+    <section class="section-wrap content-section" id="resume">
+      <div class="section-heading"><p class="eyebrow">ABOUT ME</p><h2>My resume</h2><p class="muted">My education, experience, technical skills, and transferable strengths.</p></div>
+      <div class="resume-visuals" aria-label="Personal profile and learning interests">
+        <figure class="visual-card"><img src="images/arsh-saini.png" alt="Professional portrait of Arsh Saini"><figcaption>Arsh Saini · Software Development Student</figcaption></figure>
+        <figure class="visual-card"><img src="images/web-development.svg" alt="Illustration of a browser window with HTML and CSS symbols"><figcaption>Interest: building websites and learning front-end development</figcaption></figure>
+        <figure class="visual-card"><img src="images/code-learning.svg" alt="Illustration of code on a computer screen"><figcaption>Currently practising programming fundamentals</figcaption></figure>
+      </div>
+      <div class="resume-grid">
+        <article class="panel">
+          <h3>Profile</h3>
+          <p>I am a Software Development student at Bow Valley College, where I am building my knowledge of programming and software development. My interest in technology began when I was young. I started learning HTML in Grade 8, and that experience sparked my interest in programming. Since then, I have wanted to learn more about how websites and software are created.</p>
+          <p>I am currently developing my skills in HTML, CSS, C++, JavaScript, SQL, and Python. I am still learning and look forward to improving through my studies and hands-on practice. I also work as a sales associate at 7-Eleven, where I interact with customers and develop skills in communication, teamwork, adaptability, and accountability.</p>
+          <p>I came from India to Canada to continue my education and work toward my career goals. In the future, I hope to become a full-stack developer and contribute to technology projects at a large multinational company in the United States. I am motivated to keep learning, strengthen my technical skills, and gain experience as I work toward that goal.</p>
+          <h3 class="spaced">Education</h3>
+          <div class="table-wrap"><table><caption>Education background</caption><thead><tr><th>Program</th><th>Institution</th></tr></thead><tbody><tr><td>Software Development Diploma</td><td>Bow Valley College</td></tr><tr><td>Six-month Software Development Course</td><td>India</td></tr></tbody></table></div>
+        </article>
+        <article class="panel">
+          <h3>Work experience</h3>
+          <div class="table-wrap"><table><caption>Employment experience</caption><thead><tr><th>Position</th><th>Employer</th><th>Status</th></tr></thead><tbody><tr><td>Sales Associate</td><td>7-Eleven</td><td>Current</td></tr></tbody></table></div>
+          <p>Interact with customers and develop communication, teamwork, adaptability, and accountability skills.</p>
+          <h3 class="spaced">Technical skills</h3>
+          <div class="table-wrap"><table><caption>Technical skills and current level</caption><thead><tr><th>Skill</th><th>Current level</th></tr></thead><tbody><tr><td>HTML and CSS</td><td>Learning and practising</td></tr><tr><td>C++</td><td>Beginner</td></tr><tr><td>JavaScript</td><td>Beginner</td></tr><tr><td>SQL</td><td>Beginner</td></tr><tr><td>Python</td><td>Beginner</td></tr></tbody></table></div>
+          <h3 class="spaced">Transferable skills</h3>
+          <ul class="clean-list"><li>Communication</li><li>Adaptability</li><li>Accountability</li><li>Teamwork and collaboration</li><li>Leadership</li><li>Problem-solving</li><li>Critical thinking</li></ul>
+          <h3 class="spaced">Work ethic and attitude</h3>
+          <p>I take responsibility for my work and stay accountable. I am committed to learning and improving my software development skills. I try to adapt when facing new tasks, value teamwork and clear communication, and approach challenges as opportunities to learn.</p>
+          <h3 class="spaced">Contact</h3>
+          <p><a href="mailto:a.saini719@mybvc.ca">a.saini719@mybvc.ca</a></p>
+        </article>
+      </div>
+    </section>
+    <section class="section-wrap content-section project-strip">
+      <div><p class="eyebrow">WHAT I'M PRACTISING</p><h2>My learning toolkit</h2><p class="muted">Quick references I use while practising front-end development.</p></div>
+      <a class="text-link" href="html-cheatsheet.html">HTML notes →</a>
+      <a class="text-link" href="css-cheatsheet.html">CSS notes →</a>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© <span id="year"></span> Arsh Saini</span><span>Built with HTML, CSS and JavaScript.</span></footer>
+</body>
+</html>

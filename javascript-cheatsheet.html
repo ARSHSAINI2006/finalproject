@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly JavaScript cheat sheet with common examples.">
+  <title>JavaScript Cheat Sheet | Arsh Saini</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">AS<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Resume</a>
+      <a href="html-cheatsheet.html">HTML Cheat Sheet</a>
+      <a href="css-cheatsheet.html">CSS Cheat Sheet</a>
+      <a class="active" href="javascript-cheatsheet.html">JavaScript Cheat Sheet</a>
+      <a href="hobby.html">My Hobbies</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme">◐</button>
+  </header>
+
+  <main class="section-wrap page-main">
+    <div class="page-intro">
+      <p class="eyebrow">MY DEVELOPER NOTES · 03</p>
+      <h1>JavaScript <span>cheat sheet</span></h1>
+      <p class="hero-text">These are some JavaScript basics I am learning. JavaScript helps make a website interactive. Search the examples to find a topic.</p>
+    </div>
+
+    <div class="toolbar">
+      <label class="search-label" for="jsSearch">Search JavaScript notes</label>
+      <input id="jsSearch" class="search-input" type="search" placeholder="Try: variables, loops, functions...">
+      <span id="jsCount" class="muted" aria-live="polite">15 topics</span>
+    </div>
+
+    <div class="cheat-grid" id="jsCards">
+      <article class="cheat-card"><span class="tag">Output</span><h2>console.log()</h2><p>Displays a message or value in the browser console.</p><pre><code>console.log("Hello world!");</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Variables</span><h2>let</h2><p>Creates a variable whose value can be changed.</p><pre><code>let age = 19;
+age = 20;</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Variables</span><h2>const</h2><p>Creates a variable that cannot be reassigned.</p><pre><code>const name = "Arsh";</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Variables</span><h2>var</h2><p>Declares a variable. let and const are usually preferred in modern JavaScript.</p><pre><code>var city = "Calgary";</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Data types</span><h2>String and Number</h2><p>A string stores text and a number stores a numeric value.</p><pre><code>let course = "Software Development";
+let marks = 85;</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Operators</span><h2>Arithmetic operators</h2><p>Use +, -, *, and / to do basic calculations.</p><pre><code>let total = 10 + 5;
+let difference = 10 - 5;</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Conditions</span><h2>if statement</h2><p>Runs code when a condition is true.</p><pre><code>let age = 19;
+if (age >= 18) {
+  console.log("Adult");
+}</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Conditions</span><h2>if...else</h2><p>Chooses between two blocks of code.</p><pre><code>if (marks >= 50) {
+  console.log("Pass");
+} else {
+  console.log("Try again");
+}</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Loops</span><h2>for loop</h2><p>Repeats code a set number of times.</p><pre><code>for (let i = 1; i <= 5; i++) {
+  console.log(i);
+}</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Loops</span><h2>while loop</h2><p>Repeats while its condition remains true.</p><pre><code>let i = 1;
+while (i <= 5) {
+  console.log(i);
+  i++;
+}</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Functions</span><h2>Function</h2><p>A function is a reusable block of code.</p><pre><code>function greet() {
+  console.log("Hello!");
+}
+greet();</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Functions</span><h2>Parameters and return</h2><p>Parameters receive information and return sends a result back.</p><pre><code>function add(a, b) {
+  return a + b;
+}
+console.log(add(2, 3));</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Arrays</span><h2>Array</h2><p>An array stores multiple values in one variable.</p><pre><code>let colours = ["red", "blue", "green"];
+console.log(colours[0]);</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Objects</span><h2>Object</h2><p>An object stores related information as key and value pairs.</p><pre><code>let student = {
+  name: "Arsh",
+  program: "Software Development"
+};</code></pre><button class="copy-button" type="button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">DOM</span><h2>getElementById()</h2><p>Selects an HTML element using its id.</p><pre><code>const heading = document.getElementById("title");
+heading.textContent = "Welcome!";</code></pre><button class="copy-button" type="button">Copy</button></article>
+    </div>
+
+    <div class="resource-box">
+      <h2>Learning resource</h2>
+      <p>For more examples, visit <a href="https://www.w3schools.com/js/" target="_blank" rel="noopener">W3Schools JavaScript Tutorial</a>.</p>
+    </div>
+  </main>
+  <footer class="site-footer"><span>© <span id="year"></span> Arsh Saini</span><span>JavaScript learning notes</span></footer>
+</body>
+</html>
