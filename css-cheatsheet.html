@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A practical CSS cheat sheet with common properties and examples.">
+  <title>CSS Cheat Sheet | Arsh Saini</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">AS<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation"><a href="index.html">Resume</a><a href="html-cheatsheet.html">HTML Cheat Sheet</a><a class="active" href="css-cheatsheet.html">CSS Cheat Sheet</a><a href="javascript-cheatsheet.html">JavaScript Cheat Sheet</a><a href="hobby.html">My Hobbies</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme">◐</button>
+  </header>
+  <main class="section-wrap page-main">
+    <div class="page-intro"><p class="eyebrow">MY DEVELOPER NOTES · 02</p><h1>CSS <span>cheat sheet</span></h1><p class="hero-text">A quick reference to CSS properties that control the layout, colours, spacing, and appearance of a website. Search for a property below.</p></div>
+    <div class="toolbar"><label class="search-label" for="cssSearch">Search CSS notes</label><input id="cssSearch" class="search-input" type="search" placeholder="Try: colour, flexbox, spacing..."><span id="cssCount" class="muted" aria-live="polite">15 topics</span></div>
+    <div class="cheat-grid" id="cssCards">
+      <article class="cheat-card"><span class="tag">Text</span><h2>color</h2><p>Sets the colour of text.</p><pre><code>color: #24324a;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Text</span><h2>font-family</h2><p>Chooses the typeface used for text.</p><pre><code>font-family: Arial, sans-serif;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Text</span><h2>font-size</h2><p>Changes the size of text.</p><pre><code>font-size: 1.2rem;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Text</span><h2>font-weight</h2><p>Controls how thick or bold text appears.</p><pre><code>font-weight: 700;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Text</span><h2>text-align</h2><p>Aligns text horizontally inside its container.</p><pre><code>text-align: center;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Background</span><h2>background-color</h2><p>Sets the background colour of an element.</p><pre><code>background-color: #f4f6fb;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Spacing</span><h2>margin</h2><p>Adds space outside an element's border.</p><pre><code>margin: 16px;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Spacing</span><h2>padding</h2><p>Adds space between content and its border.</p><pre><code>padding: 20px;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Border</span><h2>border</h2><p>Adds a line around an element.</p><pre><code>border: 1px solid #dce2ed;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Border</span><h2>border-radius</h2><p>Rounds the corners of an element.</p><pre><code>border-radius: 12px;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Layout</span><h2>display</h2><p>Controls how an element participates in layout.</p><pre><code>display: flex;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Layout</span><h2>justify-content</h2><p>Aligns flex items along the main axis.</p><pre><code>justify-content: space-between;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Layout</span><h2>align-items</h2><p>Aligns flex items along the cross axis.</p><pre><code>align-items: center;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Sizing</span><h2>max-width</h2><p>Sets the maximum width an element can reach.</p><pre><code>max-width: 1100px;</code></pre><button class="copy-button">Copy</button></article>
+      <article class="cheat-card"><span class="tag">Responsive</span><h2>@media</h2><p>Applies styles when a screen matches a condition.</p><pre><code>@media (max-width: 700px) {
+  .nav-links { display: none; }
+}</code></pre><button class="copy-button">Copy</button></article>
+    </div>
+    <div class="resource-box"><h2>Learning resource</h2><p>For more examples, visit <a href="https://www.w3schools.com/css/" target="_blank" rel="noopener">W3Schools CSS Tutorial</a>.</p></div>
+  </main>
+  <footer class="site-footer"><span>© <span id="year"></span> Arsh Saini</span><span>CSS learning notes</span></footer>
+</body>
+</html>
